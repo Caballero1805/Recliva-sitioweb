@@ -1,0 +1,193 @@
+---
+// Sección principal - Split screen
+---
+
+<section class="hero">
+  <div class="container hero-container">
+    <div class="hero-content slide-in-left">
+      <h1>Reciclaje responsable para un futuro sostenible</h1>
+
+      <div class="hero-buttons fade-in">
+        <a href="#contacto" class="btn">
+          Contáctanos
+        </a>
+        <a href="#servicios" class="btn btn-outline">
+          Conoce más
+        </a>
+      </div>
+    </div>
+    <div class="hero-image slide-in-right">
+      <div class="image-placeholder">
+        <img src="/images/recicla.jpg" alt="" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    background-color: var(--color-blanco);
+    padding: 4rem 0;
+  }
+
+  .hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .hero-content h1 {
+    margin-bottom: 1.5rem;
+    font-size: 3.5rem;
+  }
+
+  .hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 500px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 1rem;
+  }
+
+  /* 🔑 CLAVE: Contenedor con proporción fija */
+  .hero-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: var(--color-fondo-seccion);
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        
+    object-position: center;  
+    display: block;           
+  }
+
+  .image-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-fondo-seccion);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .image-placeholder span {
+    font-size: 4rem;
+  }
+
+  .image-placeholder p {
+    color: var(--color-texto-secundario);
+  }
+
+  /* ============================================
+     ANIMACIONES ESPECÍFICAS DEL HERO
+     ============================================ */
+
+  /* El contenido entra desde la izquierda */
+  .hero-content {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideInLeft 0.8s ease forwards;
+  }
+
+  /* La imagen entra desde la derecha con ligero delay */
+  .hero-image {
+    opacity: 0;
+    transform: translateX(50px);
+    animation: slideInRight 0.8s ease 0.2s forwards;
+  }
+
+  /* Los botones aparecen después del título */
+  .hero-buttons {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease 0.6s forwards;
+  }
+
+  @keyframes slideInLeft {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Efecto de zoom sutil en la imagen al hacer hover */
+  .hero-image img {
+    transition: transform 0.5s ease;
+  }
+
+  .hero-image:hover img {
+    transform: scale(1.03);
+  }
+
+  /* Responsive Hero */
+  @media (max-width: 768px) {
+    .hero-container {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .hero-content h1 {
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .hero-content p {
+      font-size: 1rem;
+      text-align: center;
+    }
+
+    .hero-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-buttons .btn {
+      width: 100%;
+      text-align: center;
+    }
+
+    .hero-image {
+      order: -1;
+      aspect-ratio: 16 / 10;
+    }
+  }
+
+  /* Accesibilidad: desactivar animaciones si el usuario lo prefiere */
+  @media (prefers-reduced-motion: reduce) {
+    .hero-content,
+    .hero-image,
+    .hero-buttons {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+
+    .hero-image img {
+      transition: none;
+    }
+  }
+</style>

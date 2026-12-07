@@ -1,0 +1,306 @@
+---
+// Materiales que aceptan - Diseño de filas horizontales con imágenes
+---
+
+<section id="materiales" class="section materiales">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Materiales que aceptamos</h2>
+      <p>Trabajamos con una amplia variedad de materiales reciclables</p>
+    </div>
+    
+    <!-- Fila 1: Metales Ferrosos -->
+    <div class="material-row metales fade-in">
+      <div class="material-row-title slide-in-left">
+        <h3>METALES FERROSOS</h3>
+      </div>
+      <div class="material-row-images">
+        <div class="material-item">
+          <img src="images/Materiales/rebabas.jpg" alt="Rebabas metalicas" />
+          <span class="material-label">Rebabas metalicas</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/pesadoCorto.jpg" alt="Pesado corto" />
+          <span class="material-label">Pesado corto</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/pesadoLargo.jpg" alt="Pesado largo" />
+          <span class="material-label">Pesado largo</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/pacas.jpg" alt="Pacas de primera" />
+          <span class="material-label">Pacas de primera</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fila 2: Metales no ferrosos -->
+    <div class="material-row plasticos fade-in">
+      <div class="material-row-title slide-in-left">
+        <h3>METALES NO FERROSOS</h3>
+      </div>
+      <div class="material-row-images">
+        <div class="material-item">
+          <img src="images/Materiales/aluminio.jpg" alt="Aluminio" />
+          <span class="material-label">Aluminio</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/laton.jpg" alt="Hilo de laton" />
+          <span class="material-label">Hilo de laton</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/cobre.jpg" alt="Cobres" />
+          <span class="material-label">Cobres</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/electronicos.jpg" alt="Electronico" />
+          <span class="material-label">Material electronico</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fila 3: METALES A BASE DE NICKEL Y REFRACTARIOS -->
+    <div class="material-row papel fade-in">
+      <div class="material-row-title slide-in-left">
+        <h3>METALES A BASE DE NICKEL Y REFRACTARIOS</h3>
+      </div>
+      <div class="material-row-images">
+        <div class="material-item">
+          <img src="images/Materiales/nickel.jpg" alt="Base nickel serie #201" />
+          <span class="material-label">Base nickel serie #201</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/nickel2.jpg" alt="Base nickel serie #304" />
+          <span class="material-label">Base nickel serie #304</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/refractarios.jpg" alt="Refractarios" />
+          <span class="material-label">Refractarios</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fila 4: Materiales no metalicos -->
+    <div class="material-row vidrio fade-in">
+      <div class="material-row-title slide-in-left">
+        <h3>MATERIALES NO METALICOS</h3>
+      </div>
+      <div class="material-row-images">
+        <div class="material-item">
+          <img src="images/Materiales/carton.jpg" alt="Carton" />
+          <span class="material-label">Carton</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/madera.jpg" alt="Madera" />
+          <span class="material-label">Madera</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/plasticos.jpg" alt="Plasticos" />
+          <span class="material-label">Plasticos</span>
+        </div>
+        <div class="material-item">
+          <img src="images/Materiales/papel.jpg" alt="Papel" />
+          <span class="material-label">Papel</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .materiales {
+    background-color: var(--color-fondo);
+  }
+
+  .section-title {
+    margin-bottom: 3rem;
+  }
+
+  /* Cada fila de materiales */
+  .material-row {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 3rem 2rem;
+    margin-bottom: 0;
+    transition: background-color 0.3s ease;
+  }
+
+  /* Título de cada fila */
+  .material-row-title h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--color-texto-principal);
+    transition: color 0.3s ease;
+  }
+
+  /* Contenedor de imágenes */
+  .material-row-images {
+    display: flex;
+    gap: 2rem;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  /* Cada item de material */
+  .material-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: default;
+  }
+
+  .material-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  /* Efecto hover: la imagen escala y aparece sombra sutil */
+  .material-item:hover img {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  /* La etiqueta se vuelve verde al hacer hover */
+  .material-item:hover .material-label {
+    color: var(--color-primario);
+  }
+
+  .material-label {
+    font-size: 0.9rem;
+    color: var(--color-texto-secundario);
+    text-align: center;
+    transition: color 0.3s ease;
+  }
+
+  /* Colores de fondo para cada fila (alternados) */
+  .metales {
+    background-color: var(--color-blanco);
+  }
+
+  .plasticos {
+    background-color: var(--color-fondo-seccion);
+  }
+
+  .papel {
+    background-color: var(--color-blanco);
+  }
+
+  .vidrio {
+    background-color: var(--color-fondo-seccion);
+  }
+
+  .electronicos {
+    background-color: var(--color-blanco);
+  }
+
+  /* ============================================
+     ANIMACIONES EN CASCADA PARA CADA FILA
+     ============================================ */
+  .material-row:nth-child(2) {
+    transition-delay: 0.1s;
+  }
+
+  .material-row:nth-child(3) {
+    transition-delay: 0.2s;
+  }
+
+  .material-row:nth-child(4) {
+    transition-delay: 0.3s;
+  }
+
+  .material-row:nth-child(5) {
+    transition-delay: 0.4s;
+  }
+
+  /* Items dentro de cada fila: aparición secuencial */
+  .material-row .material-item {
+    opacity: 0;
+    transform: translateY(15px);
+    animation: materialEntrada 0.5s ease forwards;
+  }
+
+  .material-row .material-item:nth-child(1) { animation-delay: 0.1s; }
+  .material-row .material-item:nth-child(2) { animation-delay: 0.2s; }
+  .material-row .material-item:nth-child(3) { animation-delay: 0.3s; }
+  .material-row .material-item:nth-child(4) { animation-delay: 0.4s; }
+
+  @keyframes materialEntrada {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Responsive Materiales */
+  @media (max-width: 768px) {
+    .material-row {
+      grid-template-columns: 1fr;
+      padding: 2rem 1rem;
+      gap: 1.5rem;
+    }
+
+    .material-row-title h3 {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    .material-row-images {
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .material-item img {
+      width: 80px;
+      height: 80px;
+    }
+
+    .material-label {
+      font-size: 0.8rem;
+    }
+
+    /* Desactivar hover de escala en móvil (mejor UX táctil) */
+    .material-item:hover img {
+      transform: none;
+      box-shadow: none;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .material-item img {
+      width: 100px;
+      height: 100px;
+    }
+  }
+
+  /* Accesibilidad */
+  @media (prefers-reduced-motion: reduce) {
+    .material-row {
+      transition: none;
+    }
+
+    .material-item {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+
+    .material-item img,
+    .material-label,
+    .material-row-title h3 {
+      transition: none;
+    }
+
+    .material-item:hover img {
+      transform: none;
+      box-shadow: none;
+    }
+  }
+</style>

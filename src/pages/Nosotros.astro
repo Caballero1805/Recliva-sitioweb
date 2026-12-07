@@ -1,0 +1,196 @@
+---
+// Quiénes somos + Misión, Visión, Valores
+---
+
+<section id="nosotros" class="section nosotros">
+  <div class="container nosotros-container">
+    <div class="nosotros-content slide-in-left">
+      <h2 class="fade-in">Sobre Recliva</h2>
+      <p class="fade-in">
+        Centro de Acopio y Gestión Responsable de Residuos Metálicos, donde
+        contamos con: <br />
+        <ul>
+          <dd>• Más de 20 años de experiencia</dd>
+          <dd>• Soluciones innovadoras en gestión de residuos</dd>
+          <dd>• Compromiso con la sostenibilidad y economía circular</dd>
+          <dd>• Atención personalizada a clientes</dd>
+        </ul>
+        <br />
+      </p>
+
+      <div class="mvv-grid">
+        <div class="mvv-card fade-in">
+          <h3>Misión</h3>
+          <p>
+            Garantizamos la correcta disposición de los residuos de manejo
+            especial, a través de procesos alineados a las regulaciones
+            actuales, generando confianza, tranquilidad y protección a nuestros
+            clientes y colaboradores, mejorando las condiciones ambientales de
+            nuestro entorno.
+          </p>
+        </div>
+
+        <div class="mvv-card fade-in">
+          <h3>Visión</h3>
+          <p>
+            En 2030 RECLIVA sea reconocida como la empresa líder en la industria
+            del reciclaje industrial y manejo de residuos, por contar con
+            infraestructura avanzada, un servicio profesional y certificado, así
+            como por haber desarrollado una cultura de economía circular.
+          </p>
+        </div>
+
+        <div class="mvv-card fade-in">
+          <h3>Valores</h3>
+          <ol>
+            <dl>1.- Compromiso</dl>
+            <dl>2.- Honestidad</dl>
+            <dl>3.- Lealtad</dl>
+            <dl>4.- Respeto</dl>
+            <dl>5.- Pasión</dl>
+            <dl>6.- Confianza</dl>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="nosotros-image slide-in-right">
+      <div class="image-placeholder">
+        <img src="/images/logo_recliva.jpeg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .nosotros-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .nosotros-content h2 {
+    margin-bottom: 1.5rem;
+  }
+
+  .nosotros-content > p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+  }
+
+  .mvv-grid {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .mvv-card {
+    padding: 1.5rem;
+    background-color: var(--color-fondo-seccion);
+    border-left: 4px solid var(--color-primario);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+
+  /* Efecto hover: desplazamiento sutil a la derecha */
+  .mvv-card:hover {
+    transform: translateX(5px);
+    background-color: var(--color-blanco);
+  }
+
+  .mvv-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-primario);
+  }
+
+  .mvv-card p {
+    font-size: 1rem;
+  }
+
+  .nosotros-image {
+    height: 500px;
+  }
+
+  .image-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-fondo-seccion);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    overflow: hidden;
+  }
+
+  /* Zoom sutil en la imagen al hacer hover */
+  .image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .image-placeholder:hover img {
+    transform: scale(1.03);
+  }
+
+  .image-placeholder span {
+    font-size: 4rem;
+  }
+
+  .image-placeholder p {
+    color: var(--color-texto-secundario);
+  }
+
+  /* ============================================
+     ANIMACIONES EN CASCADA PARA MVV CARDS
+     ============================================ */
+  .mvv-grid .mvv-card:nth-child(1) {
+    transition-delay: 0.1s;
+  }
+
+  .mvv-grid .mvv-card:nth-child(2) {
+    transition-delay: 0.2s;
+  }
+
+  .mvv-grid .mvv-card:nth-child(3) {
+    transition-delay: 0.3s;
+  }
+
+  /* Responsive Nosotros */
+  @media (max-width: 768px) {
+    .nosotros-container {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .nosotros-image {
+      order: -1;
+      height: 250px;
+    }
+
+    .mvv-grid {
+      gap: 1rem;
+    }
+
+    .mvv-card {
+      padding: 1rem;
+    }
+  }
+
+  /* Accesibilidad */
+  @media (prefers-reduced-motion: reduce) {
+    .mvv-card {
+      transition: none;
+    }
+
+    .mvv-card:hover {
+      transform: none;
+    }
+
+    .image-placeholder img {
+      transition: none;
+    }
+  }
+</style>

@@ -1,0 +1,218 @@
+---
+// Pie de página
+---
+
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-col fade-in">
+      <div class="logo">
+        <span class="logo-icon">♻</span>
+        <span class="logo-text">Recliva</span>
+      </div>
+      <p>Reciclaje responsable para un futuro sostenible</p>
+    </div>
+
+    <div class="footer-col fade-in">
+      <h4>Enlaces rápidos</h4>
+      <ul>
+        <li>
+          <a href="/#nosotros">Nosotros</a>
+        </li>
+        <li>
+          <a href="/#servicios">Servicios</a>
+        </li>
+        <li>
+          <a href="/#metodologia">Cómo trabajamos</a>
+        </li>
+        <li>
+          <a href="/#contacto">Contacto</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-col fade-in">
+      <h4>Contacto</h4>
+      <ul>
+        <li>
+          Lázaro Cárdenas 115 A, Maravillas Jesús María, CP 20900
+          Aguascalientes, México
+        </li>
+        <li>+52 449 104 1122</li>
+        <li>priscila.lira@recliva.com.mx</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 Recliva. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background-color: var(--color-texto-principal);
+    color: var(--color-blanco);
+    padding: 4rem 0 0;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+  }
+
+  .footer-col .logo {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: transform 0.3s ease;
+  }
+
+  /* El logo se desplaza sutilmente al hacer hover */
+  .footer-col .logo:hover {
+    transform: translateX(5px);
+  }
+
+  .footer-col .logo-icon {
+    color: var(--color-primario);
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+  }
+
+  .footer-col .logo:hover .logo-icon {
+    transform: rotate(15deg);
+  }
+
+  .footer-col .logo-text {
+    color: var(--color-blanco);
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
+  .footer-col p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95rem;
+  }
+
+  .footer-col h4 {
+    color: var(--color-blanco);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+  }
+
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-col ul li {
+    margin-bottom: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95rem;
+  }
+
+  .footer-col ul li a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+    display: inline-block;
+  }
+
+  /* Underline animado en los enlaces del footer */
+  .footer-col ul li a::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--color-primario);
+    transition: width 0.3s ease;
+  }
+
+  .footer-col ul li a:hover {
+    color: var(--color-primario);
+    opacity: 1;
+  }
+
+  .footer-col ul li a:hover::after {
+    width: 100%;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem 0;
+  }
+
+  .footer-bottom p {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.9rem;
+  }
+
+  /* ============================================
+     ANIMACIONES EN CASCADA PARA COLUMNAS
+     ============================================ */
+  .footer-container .footer-col:nth-child(1) {
+    transition-delay: 0.1s;
+  }
+
+  .footer-container .footer-col:nth-child(2) {
+    transition-delay: 0.2s;
+  }
+
+  .footer-container .footer-col:nth-child(3) {
+    transition-delay: 0.3s;
+  }
+
+  /* Responsive Footer */
+  @media (max-width: 768px) {
+    .footer-container {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .footer-col .logo {
+      justify-content: center;
+    }
+
+    .footer-col .logo:hover {
+      transform: none; /* Desactivar en móvil */
+    }
+
+    .footer-col ul {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Desactivar hover de underline en móvil */
+    .footer-col ul li a::after {
+      display: none;
+    }
+  }
+
+  /* Accesibilidad */
+  @media (prefers-reduced-motion: reduce) {
+    .footer-col,
+    .footer-col .logo,
+    .footer-col .logo-icon,
+    .footer-col ul li a,
+    .footer-col ul li a::after {
+      transition: none;
+    }
+
+    .footer-col .logo:hover {
+      transform: none;
+    }
+
+    .footer-col .logo:hover .logo-icon {
+      transform: none;
+    }
+  }
+</style>

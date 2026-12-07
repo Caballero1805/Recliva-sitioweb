@@ -1,0 +1,248 @@
+---
+// Metodología de trabajo - Optimizado para infografías anchas
+---
+
+<section id="metodologia" class="section metodologia">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Cómo trabajamos</h2>
+      <p>Proceso claro y transparente para la compra de materiales reciclados</p>
+    </div>
+    
+    <div class="metodologia-grid">
+      <!-- Columna Izquierda: Pasos -->
+      <div class="metodologia-col slide-in-left">
+        <h3> Compra de materiales</h3>
+        <ol class="pasos-lista">
+          <li class="paso-item">
+            <span class="paso-numero">1</span>
+            <div>
+              <h4>Contacto inicial</h4>
+              <p>Nos compartes el tipo de material o servicio que necesita.</p>
+            </div>
+          </li>
+          <li class="paso-item">
+            <span class="paso-numero">2</span>
+            <div>
+              <h4>Revisión</h4>
+              <p>Conversamos sobre las necesidades específicas del proyecto.</p>
+            </div>
+          </li>
+          <li class="paso-item">
+            <span class="paso-numero">3</span>
+            <div>
+              <h4>Coordinación</h4>
+              <p>Acordamos la compra o servicio y la logística correspondiente.</p>
+            </div>
+          </li>
+          <li class="paso-item">
+            <span class="paso-numero">4</span>
+            <div>
+              <h4>Seguimiento</h4>
+              <p>Atención personalizada y comunicación durante el proceso.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      
+      <!-- Columna Derecha: Imagen Infográfica -->
+      <div class="metodologia-imagen-wrapper slide-in-right">
+        <img 
+          src="/images/proceso.jpeg" 
+          alt="Diagrama del proceso de compra y reciclaje en Recliva"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .metodologia {
+    background-color: var(--color-fondo-seccion);
+    padding: 6rem 0;
+  }
+
+  .metodologia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .metodologia-col h3 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: var(--color-texto-principal);
+  }
+
+  /* Lista de pasos */
+  .pasos-lista {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .pasos-lista li {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    transition: transform 0.3s ease;
+  }
+
+  /* Efecto hover: desplazamiento sutil a la derecha */
+  .pasos-lista li:hover {
+    transform: translateX(8px);
+  }
+
+  .paso-numero {
+    width: 45px;
+    height: 45px;
+    background-color: var(--color-primario);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-radius: 4px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+
+  /* El número escala y cambia de tono al hacer hover en el paso */
+  .pasos-lista li:hover .paso-numero {
+    transform: scale(1.1);
+    background-color: var(--color-primario-suave);
+  }
+
+  .pasos-lista h4 {
+    font-size: 1.2rem;
+    margin: 0 0 0.5rem 0;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+
+  .pasos-lista li:hover h4 {
+    color: var(--color-primario);
+  }
+
+  .pasos-lista p {
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.5;
+    color: var(--color-texto-secundario);
+  }
+
+  /* 🔑 SOLUCIÓN PARA LA IMAGEN ANCHA */
+  .metodologia-imagen-wrapper {
+    width: 100%;
+    background-color: var(--color-blanco); 
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+  }
+
+  .metodologia-imagen-wrapper:hover {
+    transform: translateY(-3px);
+  }
+
+  .metodologia-imagen-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  /* ============================================
+     ANIMACIONES EN CASCADA PARA LOS PASOS
+     ============================================ */
+  .paso-item {
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: pasoEntrada 0.5s ease forwards;
+  }
+
+  .paso-item:nth-child(1) { animation-delay: 0.2s; }
+  .paso-item:nth-child(2) { animation-delay: 0.4s; }
+  .paso-item:nth-child(3) { animation-delay: 0.6s; }
+  .paso-item:nth-child(4) { animation-delay: 0.8s; }
+
+  @keyframes pasoEntrada {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  /* Responsive: En móviles se apilan */
+  @media (max-width: 900px) {
+    .metodologia-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .metodologia-col {
+      order: 2;
+    }
+
+    .metodologia-imagen-wrapper {
+      order: 1;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .metodologia {
+      padding: 3rem 0;
+    }
+
+    .metodologia-grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .metodologia-col h3 {
+      font-size: 1.25rem;
+    }
+
+    .pasos-lista li {
+      gap: 0.75rem;
+    }
+
+    .pasos-lista li:hover {
+      transform: none; /* Evita desplazamientos en táctil */
+    }
+
+    .paso-numero {
+      width: 35px;
+      height: 35px;
+      font-size: 1rem;
+    }
+  }
+
+  /* Accesibilidad */
+  @media (prefers-reduced-motion: reduce) {
+    .paso-item {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+
+    .pasos-lista li,
+    .paso-numero,
+    .metodologia-imagen-wrapper {
+      transition: none;
+    }
+
+    .pasos-lista li:hover {
+      transform: none;
+    }
+
+    .pasos-lista li:hover .paso-numero {
+      transform: none;
+    }
+  }
+</style>

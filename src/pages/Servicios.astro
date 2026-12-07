@@ -1,0 +1,152 @@
+---
+// Servicios que ofrece Recliva
+---
+
+<section id="servicios" class="section servicios">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Nuestros servicios</h2>
+      <p>Soluciones integrales de reciclaje para empresas y particulares</p>
+    </div>
+    
+    <div class="servicios-grid">
+      <div class="servicio-card fade-in">
+        <h3>Compra de scrap</h3>
+        <p>Gestionamos los residuos de manejo especial generados por los procesos productivos de las empresas.</p>
+      </div>
+      
+      <div class="servicio-card fade-in">
+        <h3>Destruccion fiscal</h3>
+        <p>El servicio de destrucción se desarrolla conforme a las necesidades del cliente,
+           dando la certeza que sus materiales serán inoperables segun sus requisitos.</p>
+      </div>
+      
+      <div class="servicio-card fade-in">
+        <h3>Compra de material de segunda mano</h3>
+        <p>Realizamos la compra de material sobrante de proceso como lo son rollos, plantillas, cintas, etc.; </p>
+      </div>
+      
+      <div class="servicio-card fade-in">
+        <h3>Venta de laminas</h3>
+        <p>Contamos con un amplio catálogo de láminas de diferentes materiales, calibres y medidas para tu proyecto.</p>
+        <br>
+        <a href="/laminas" class="card-link">Ver catálogo completo →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .servicios {
+    background-color: var(--color-fondo-seccion);
+  }
+
+  .card-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--color-primario);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .card-link:hover {
+    border-bottom-color: var(--color-primario);
+    opacity: 1;
+    transform: translateX(5px); /* La flecha se mueve ligeramente */
+  }
+
+  .servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .servicio-card {
+    background-color: var(--color-blanco);
+    padding: 2rem;
+    border: 1px solid var(--color-borde);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    cursor: default;
+  }
+
+  /* Efecto hover: elevación sutil + borde verde */
+  .servicio-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primario);
+  }
+
+  .servicio-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .servicio-card h3 {
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+    transition: color 0.3s ease;
+  }
+
+  /* El título cambia a verde al hacer hover en la card */
+  .servicio-card:hover h3 {
+    color: var(--color-primario);
+  }
+
+  .servicio-card p {
+    font-size: 1rem;
+  }
+
+  /* ============================================
+     ANIMACIONES EN CASCADA PARA LAS CARDS
+     ============================================ */
+  .servicios-grid .servicio-card:nth-child(1) {
+    transition-delay: 0.1s;
+  }
+
+  .servicios-grid .servicio-card:nth-child(2) {
+    transition-delay: 0.2s;
+  }
+
+  .servicios-grid .servicio-card:nth-child(3) {
+    transition-delay: 0.3s;
+  }
+
+  .servicios-grid .servicio-card:nth-child(4) {
+    transition-delay: 0.4s;
+  }
+
+  /* Responsive Servicios */
+  @media (max-width: 768px) {
+    .servicios-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .servicio-card {
+      padding: 1.5rem;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .servicios-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* Accesibilidad */
+  @media (prefers-reduced-motion: reduce) {
+    .servicio-card {
+      transition: none;
+    }
+
+    .servicio-card:hover {
+      transform: none;
+    }
+
+    .card-link:hover {
+      transform: none;
+    }
+  }
+</style>
